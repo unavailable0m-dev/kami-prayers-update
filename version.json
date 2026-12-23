@@ -2,14 +2,14 @@
   "versionCode": 12,
   "versionName": "1.0.11",
   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/kami-prayers-1.0.11.apk",
-  "notes": "تحديث Kami Prayers 1.0.11",
+  "notes": "",
   "size": 23517805,
-  "sha256": "2c21cae0aab471ef88fec8a7faeff1d22d9662e31f52035a78ea1ae6e70945dd",
+  "sha256": "567ed567ccb9caafccc7d7d75cb406a41bebdbd9277d2d985b9b927fcd35d7d2",
   "patch": {
     "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.10-to-1.0.11.bin",
     "size": 93279,
-    "sha256": "0c3121438872d9f2f9a6439c6b450177a885275e957f7a37e24d61b21aa70487",
-    "targetSha256": "2c21cae0aab471ef88fec8a7faeff1d22d9662e31f52035a78ea1ae6e70945dd",
+    "sha256": "57a40f61956309c891c747e3e540bc56b1595a3d7d408eb9ed18d781daf86cd0",
+    "targetSha256": "567ed567ccb9caafccc7d7d75cb406a41bebdbd9277d2d985b9b927fcd35d7d2",
     "baseSha256": "9a575641c0f40a00242b29f9c5915500d290acd631dc0e4fdff66cb85fa7ff7e"
   }
 }
