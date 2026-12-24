@@ -7,7 +7,7 @@
   "sha256": "1b0ff202f2b6de55f13e9c99308ef373d76209bf7cc51ab84cf1180f3e646afc",
   "patch": {
     "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.11-to-1.0.12.bin",
-    "size": 3171871,
+    "size": 84956,
     "sha256": "fb5db171dcbef777196cdf2de4f5a3086d26d8d501ff33ff9a86d508157bae58",
     "targetSha256": "1b0ff202f2b6de55f13e9c99308ef373d76209bf7cc51ab84cf1180f3e646afc",
     "baseSha256": "567ed567ccb9caafccc7d7d75cb406a41bebdbd9277d2d985b9b927fcd35d7d2"
