@@ -1,150 +1,157 @@
 {
- "versionCode": 39,
- "versionName": "1.0.38",
- "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/kami-prayers-1.0.38.apk",
+ "versionCode": 41,
+ "versionName": "1.0.40",
+ "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/kami-prayers-1.0.40.apk",
  "notes": "",
- "size": 23985253,
- "sha256": "e92300e778c5200d483118a199e85140865e212a258d9e578ccd59b07335ab7b",
+ "size": 23997541,
+ "sha256": "258c15d54fdc16897e380d52a6f189f0b642072d8d1f3d95d763dd115791f495",
  "patch": {
-  "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.37-to-1.0.38.bin",
-  "size": 3113480,
-  "sha256": "5cd54eb960f424cee48cbc1ee6121e5f0c865641fdee5856e1124a37d8ddb209",
-  "targetSha256": "e92300e778c5200d483118a199e85140865e212a258d9e578ccd59b07335ab7b",
-  "baseSha256": "f99b804b54b421edea56181d78c8076ad436cb57b484ddf9f0a9da16a2daf12b"
+  "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.38-to-1.0.40.bin",
+  "size": 3115232,
+  "sha256": "bbcedd820034b2ce26622a7657d69272615bfae89a79a8f7802ae17031f3c1a2",
+  "targetSha256": "258c15d54fdc16897e380d52a6f189f0b642072d8d1f3d95d763dd115791f495",
+  "baseSha256": "e92300e778c5200d483118a199e85140865e212a258d9e578ccd59b07335ab7b"
  },
  "patches": [
   {
-   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.14-to-1.0.38.bin",
-   "size": 7859750,
-   "sha256": "a01a1ec1db672647884344e5e2b23f8f56904eadec123e8863b9cf0bffc05118",
-   "targetSha256": "e92300e778c5200d483118a199e85140865e212a258d9e578ccd59b07335ab7b",
+   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.14-to-1.0.40.bin",
+   "size": 7872038,
+   "sha256": "003a19d6b707cdef3a189cb7f2b1bc2d7f509f7c06e63465254b9108402e75b4",
+   "targetSha256": "258c15d54fdc16897e380d52a6f189f0b642072d8d1f3d95d763dd115791f495",
    "baseSha256": "5010c75820c719bbcc67b7f85ffab43b75617cf33a2c3e1f4dda0f30a0aa0df3"
   },
   {
-   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.18-to-1.0.38.bin",
-   "size": 7738103,
-   "sha256": "81d4f5f65bde306c17ae26b3a74e0fc3c05f7ea440569b3a29a22a30606dc042",
-   "targetSha256": "e92300e778c5200d483118a199e85140865e212a258d9e578ccd59b07335ab7b",
+   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.18-to-1.0.40.bin",
+   "size": 7750391,
+   "sha256": "b367058abb06c647af42b7b6d3f3a9a7e952fb881c8bf93bf9266c3f4e4e043a",
+   "targetSha256": "258c15d54fdc16897e380d52a6f189f0b642072d8d1f3d95d763dd115791f495",
    "baseSha256": "e2a2839ed7dfadbc5f74ad0f137d9783a6b642af8b649b793199b559d19848a2"
   },
   {
-   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.19-to-1.0.38.bin",
-   "size": 7738022,
-   "sha256": "c23c70dfdd2394710a52991fe7024cafa3ff4a0f2bb4d27e4e50bf04857f3a23",
-   "targetSha256": "e92300e778c5200d483118a199e85140865e212a258d9e578ccd59b07335ab7b",
+   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.19-to-1.0.40.bin",
+   "size": 7750310,
+   "sha256": "d7611e0b69dc1303a8c8647f2250bf8aaa4a9fbd7f36ecb1101d5f12685d08c1",
+   "targetSha256": "258c15d54fdc16897e380d52a6f189f0b642072d8d1f3d95d763dd115791f495",
    "baseSha256": "b1fd852813e5979ff767405d30f40e85430152fde92d2dd2fffe6b350b4c6407"
   },
   {
-   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.20-to-1.0.38.bin",
-   "size": 7717801,
-   "sha256": "97f701b9c1c10f594ff2e955f5a171a9418bcb03c108b1192580efbf3293636e",
-   "targetSha256": "e92300e778c5200d483118a199e85140865e212a258d9e578ccd59b07335ab7b",
+   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.20-to-1.0.40.bin",
+   "size": 7730089,
+   "sha256": "10d672ec1bbfd059d8a74cd68437d34eb6e63f71c880ed1dd7886eb0fa0945a4",
+   "targetSha256": "258c15d54fdc16897e380d52a6f189f0b642072d8d1f3d95d763dd115791f495",
    "baseSha256": "11287d5afce6be23d2eda430c134e049d7ab7ea333adda0c4f0fcc4c9c84a18c"
   },
   {
-   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.21-to-1.0.38.bin",
-   "size": 7717801,
-   "sha256": "1b5aae78e7f78ada41852cd704709cd6bb5e71d855c2c21becccbfb4ee3e2882",
-   "targetSha256": "e92300e778c5200d483118a199e85140865e212a258d9e578ccd59b07335ab7b",
+   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.21-to-1.0.40.bin",
+   "size": 7730089,
+   "sha256": "4cae5eb09672fc1dc24b04881b78b716dc1431fb3c47dcef0d3afcbe7157802a",
+   "targetSha256": "258c15d54fdc16897e380d52a6f189f0b642072d8d1f3d95d763dd115791f495",
    "baseSha256": "2fbd21d283b811ca5202fc5535234e6788763dd862ef5c2b5104fe11b543f54b"
   },
   {
-   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.23-to-1.0.38.bin",
-   "size": 7125929,
-   "sha256": "b0c781d9c88af453ed38537bae9c66e7cd151f3d623c8ae9686726e3972f4ab4",
-   "targetSha256": "e92300e778c5200d483118a199e85140865e212a258d9e578ccd59b07335ab7b",
+   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.23-to-1.0.40.bin",
+   "size": 7138217,
+   "sha256": "2dfd49293b2bfbd47213c41931cfee5e2a857f1201d6d07a5fdad42bd30b959c",
+   "targetSha256": "258c15d54fdc16897e380d52a6f189f0b642072d8d1f3d95d763dd115791f495",
    "baseSha256": "e522b8c4418570dcd6f09ea464bd291aa5e8fce9a29e3db35cb5a8c852b69499"
   },
   {
-   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.24-to-1.0.38.bin",
-   "size": 7124999,
-   "sha256": "ad063569e4816a94a1ebba7b040e9343dfc14359c6c7a661289776ee8c52d859",
-   "targetSha256": "e92300e778c5200d483118a199e85140865e212a258d9e578ccd59b07335ab7b",
+   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.24-to-1.0.40.bin",
+   "size": 7137287,
+   "sha256": "a19df776c0d07876baaca935c980af8e3569b4deaf7c85e7c91578ec374e11c2",
+   "targetSha256": "258c15d54fdc16897e380d52a6f189f0b642072d8d1f3d95d763dd115791f495",
    "baseSha256": "2f401af88f4d0009d1833365caee90b9af6f013e4bc1f82ef6006eb397a77e38"
   },
   {
-   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.25-to-1.0.38.bin",
-   "size": 7124999,
-   "sha256": "525376b3e6ff9a0529b4892788d3907ed85907c6a25e96f05d458fefbd297859",
-   "targetSha256": "e92300e778c5200d483118a199e85140865e212a258d9e578ccd59b07335ab7b",
+   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.25-to-1.0.40.bin",
+   "size": 7137287,
+   "sha256": "7d1f5f36692c6dec03c8d083405c26d6524f6b7e546466f21a03953f761594ae",
+   "targetSha256": "258c15d54fdc16897e380d52a6f189f0b642072d8d1f3d95d763dd115791f495",
    "baseSha256": "943db77437d394ee7d25a8f9f5feeb86423065b07bad82bf82c37ce4c514aa4b"
   },
   {
-   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.26-to-1.0.38.bin",
-   "size": 7124988,
-   "sha256": "ef418f2f7ccc39eddeacc769dc5246618c6ccd628a776e05f5a2384eed5a4249",
-   "targetSha256": "e92300e778c5200d483118a199e85140865e212a258d9e578ccd59b07335ab7b",
+   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.26-to-1.0.40.bin",
+   "size": 7137276,
+   "sha256": "4264d7065df230ef00b864c818ed4a4f94243500f2ac4c5806c1309a7f6a79c3",
+   "targetSha256": "258c15d54fdc16897e380d52a6f189f0b642072d8d1f3d95d763dd115791f495",
    "baseSha256": "7adfb88e53607f2dd05b2fe48cfc92b377333ee97fd16880dfb68c8f2123a61a"
   },
   {
-   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.27-to-1.0.38.bin",
-   "size": 7119401,
-   "sha256": "6f4839a285a4cd2b2b6121b4688fd92b9d679af3e7256d1f4cdca9a557313c79",
-   "targetSha256": "e92300e778c5200d483118a199e85140865e212a258d9e578ccd59b07335ab7b",
+   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.27-to-1.0.40.bin",
+   "size": 7131689,
+   "sha256": "5cbeb9ac669e841b5a44f0e055a6915a378f5bd06f1442191032edf000e8fa9b",
+   "targetSha256": "258c15d54fdc16897e380d52a6f189f0b642072d8d1f3d95d763dd115791f495",
    "baseSha256": "eb42921d83d59040a5bd4e0b3043bbfff4431695131ba222df490ac852935bc6"
   },
   {
-   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.28-to-1.0.38.bin",
-   "size": 7119109,
-   "sha256": "93f344c11fba4b165098d415179eb61ff394a02c9088b4994d0d09a4d92b2cbf",
-   "targetSha256": "e92300e778c5200d483118a199e85140865e212a258d9e578ccd59b07335ab7b",
+   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.28-to-1.0.40.bin",
+   "size": 7131397,
+   "sha256": "b63a9ec257057e2735ceac92fe63bd6858816201332e26b6baabc89136c82c60",
+   "targetSha256": "258c15d54fdc16897e380d52a6f189f0b642072d8d1f3d95d763dd115791f495",
    "baseSha256": "27950edeaaee9d115d68052d4c9cfc9c44f857662c5b69a0b3faedddde6049a5"
   },
   {
-   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.29-to-1.0.38.bin",
-   "size": 7114081,
-   "sha256": "94b04b9b252b9532d898a7be3e595795cd83803ce3330540dcf79b6dc25b60f2",
-   "targetSha256": "e92300e778c5200d483118a199e85140865e212a258d9e578ccd59b07335ab7b",
+   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.29-to-1.0.40.bin",
+   "size": 7126369,
+   "sha256": "e71bdf7f1515fd379eb1abf4fc23f08a643d09a70414dc35b698d32016d237a9",
+   "targetSha256": "258c15d54fdc16897e380d52a6f189f0b642072d8d1f3d95d763dd115791f495",
    "baseSha256": "525bf0c48cd6af0f27d7f6b0b718562d22584eca8ea7adf51316b35e594b3c95"
   },
   {
-   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.30-to-1.0.38.bin",
-   "size": 6915334,
-   "sha256": "9c64e171cebfbe91881ed8eabe8d25c0542764b7230e278f8771e493128d8d78",
-   "targetSha256": "e92300e778c5200d483118a199e85140865e212a258d9e578ccd59b07335ab7b",
+   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.30-to-1.0.40.bin",
+   "size": 6927622,
+   "sha256": "e904aec011e0ea72b6793bf06d5bdb10f931f5fb45f92d16838b0a5b4a70eeec",
+   "targetSha256": "258c15d54fdc16897e380d52a6f189f0b642072d8d1f3d95d763dd115791f495",
    "baseSha256": "8430229056e454d977bc5bf251a80dba797084a90ee1bc42af39e4b781df0007"
   },
   {
-   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.31-to-1.0.38.bin",
-   "size": 6915253,
-   "sha256": "d52461a09dc37b83fc0ced31667d7b51ec1003a3bc5ecea9a0dcc621d0503fa0",
-   "targetSha256": "e92300e778c5200d483118a199e85140865e212a258d9e578ccd59b07335ab7b",
+   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.31-to-1.0.40.bin",
+   "size": 6927541,
+   "sha256": "78e86a2073fb2525a405a14ac14fa73c083f9ef959ee02b53ba0021c47f295e8",
+   "targetSha256": "258c15d54fdc16897e380d52a6f189f0b642072d8d1f3d95d763dd115791f495",
    "baseSha256": "3af8eddda66e6e05ab97d1aad0aeb35a7a59b0772d2e11df5acddaffc2ae13a0"
   },
   {
-   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.32-to-1.0.38.bin",
-   "size": 3134356,
-   "sha256": "9e70cfed36d558a1a4f780968d8705b690c65b45d60479704eb9359352f129cb",
-   "targetSha256": "e92300e778c5200d483118a199e85140865e212a258d9e578ccd59b07335ab7b",
+   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.32-to-1.0.40.bin",
+   "size": 3146644,
+   "sha256": "ebe06f9fd52051cc4da6148479fe056caed818776880d970cc13afdaf61f501b",
+   "targetSha256": "258c15d54fdc16897e380d52a6f189f0b642072d8d1f3d95d763dd115791f495",
    "baseSha256": "d61cc89d683f710b960c5c8ab0feb1342842b906e928da8eba87569d8dfeb44d"
   },
   {
-   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.33-to-1.0.38.bin",
-   "size": 3127803,
-   "sha256": "28f04c898a3e8f98d8d2ea84f0b3a3b076242f291a49bc878ad9e6264f6d1fb2",
-   "targetSha256": "e92300e778c5200d483118a199e85140865e212a258d9e578ccd59b07335ab7b",
+   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.33-to-1.0.40.bin",
+   "size": 3140091,
+   "sha256": "35be6ba088ad859a33fff6af20249829a4adbc172309735c6b6dcce19c2a30cf",
+   "targetSha256": "258c15d54fdc16897e380d52a6f189f0b642072d8d1f3d95d763dd115791f495",
    "baseSha256": "96f82edc45c5fbf1c2fd038fc2c99bb9754fc2183fa70cbfd4fecc64d6c96487"
   },
   {
-   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.34-to-1.0.38.bin",
-   "size": 3113480,
-   "sha256": "bd37b979f768acd665b04859f26f4e02c4a9852f221e0dd0ac0537b43ab8581a",
-   "targetSha256": "e92300e778c5200d483118a199e85140865e212a258d9e578ccd59b07335ab7b",
+   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.34-to-1.0.40.bin",
+   "size": 3125768,
+   "sha256": "6b812a64c8b0b5fca76518dfdd598c05f5eb28b6eb4535e32f9c272e943ec497",
+   "targetSha256": "258c15d54fdc16897e380d52a6f189f0b642072d8d1f3d95d763dd115791f495",
    "baseSha256": "5add3d30dad163510a1ad957aa8f5a4f70782c5c1d19a59d61110ff3fea0a791"
   },
   {
-   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.35-to-1.0.38.bin",
-   "size": 3113480,
-   "sha256": "f59738564b5b2f6bb26aa92367ded00d3dc1cb0c11b2425881719defbc7a9c31",
-   "targetSha256": "e92300e778c5200d483118a199e85140865e212a258d9e578ccd59b07335ab7b",
+   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.35-to-1.0.40.bin",
+   "size": 3125768,
+   "sha256": "d90e1dbed259941b4fac79e9e54fa8e2d1cfba28559c8f7feaf92ebb6ed8b1bb",
+   "targetSha256": "258c15d54fdc16897e380d52a6f189f0b642072d8d1f3d95d763dd115791f495",
    "baseSha256": "c780bed14a9d9bea7bf270156bc63aa57625ed71bf7a58b07a70a04877365163"
   },
   {
-   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.37-to-1.0.38.bin",
-   "size": 3113480,
-   "sha256": "5cd54eb960f424cee48cbc1ee6121e5f0c865641fdee5856e1124a37d8ddb209",
-   "targetSha256": "e92300e778c5200d483118a199e85140865e212a258d9e578ccd59b07335ab7b",
+   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.37-to-1.0.40.bin",
+   "size": 3125768,
+   "sha256": "4e098d29a41b619bcf947a5c35e0a36955c7a3f6cb4439b2cce42f81272337e6",
+   "targetSha256": "258c15d54fdc16897e380d52a6f189f0b642072d8d1f3d95d763dd115791f495",
    "baseSha256": "f99b804b54b421edea56181d78c8076ad436cb57b484ddf9f0a9da16a2daf12b"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/unavailable0m-dev/kami-prayers-update/main/patch-1.0.38-to-1.0.40.bin",
+   "size": 3115232,
+   "sha256": "bbcedd820034b2ce26622a7657d69272615bfae89a79a8f7802ae17031f3c1a2",
+   "targetSha256": "258c15d54fdc16897e380d52a6f189f0b642072d8d1f3d95d763dd115791f495",
+   "baseSha256": "e92300e778c5200d483118a199e85140865e212a258d9e578ccd59b07335ab7b"
   }
  ]
 }
